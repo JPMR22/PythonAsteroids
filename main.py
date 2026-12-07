@@ -6,7 +6,7 @@ from player import Player
 def main():
     pygame.init()
     clock = pygame.time.Clock()
-    dt: float = 1.0
+    dt: float = 0.0
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
     print(f"Starting Asteroids with pygame version: {pygame.version.ver}")
     print(f"Screen width: {SCREEN_WIDTH}\nScreen height: {SCREEN_HEIGHT}")
