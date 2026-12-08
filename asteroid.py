@@ -10,3 +10,5 @@ class Asteroid(CircleShape):
 
     def update(self, dt) -> None:
         self.position += (self.velocity * dt)
+
+    
